@@ -55,5 +55,7 @@
   "nftCollections": "NFT коллекции",
   "nftCollectionsSub": "NFT коллекции Magi",
   "tokens": "Токены",
-  "tokensSub": "Взаимозаменяемые токены Magi"
+  "tokensSub": "Взаимозаменяемые токены Magi",
+  "keyGenerator": "Генератор ключей",
+  "keyGeneratorSub": "Получение ключей Hive из сид-фразы"
 }

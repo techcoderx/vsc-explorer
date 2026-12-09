@@ -55,5 +55,7 @@
       "Epoch": "Epoch",
       "Contract": "Contract"
     }
-  }
+  },
+  "keyGenerator": "Key Generator",
+  "keyGeneratorSub": "Derive Hive keys from a seed phrase"
 }

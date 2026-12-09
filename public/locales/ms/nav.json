@@ -55,5 +55,7 @@
   "nftCollections": "Koleksi NFT",
   "nftCollectionsSub": "Koleksi NFT Magi",
   "tokens": "Token",
-  "tokensSub": "Token boleh tukar ganti Magi"
+  "tokensSub": "Token boleh tukar ganti Magi",
+  "keyGenerator": "Penjana Kunci",
+  "keyGeneratorSub": "Terbitkan kunci Hive daripada frasa benih"
 }

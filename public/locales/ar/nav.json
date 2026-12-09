@@ -55,5 +55,7 @@
   "nftCollections": "مجموعات NFT",
   "nftCollectionsSub": "مجموعات NFT على Magi",
   "tokens": "الرموز",
-  "tokensSub": "رموز Magi القابلة للاستبدال"
+  "tokensSub": "رموز Magi القابلة للاستبدال",
+  "keyGenerator": "مولّد المفاتيح",
+  "keyGeneratorSub": "اشتقاق مفاتيح Hive من عبارة استرداد"
 }

@@ -47,6 +47,7 @@ import { AddressCharts } from './components/pages/charts/Addresses'
 import { ContractsCharts } from './components/pages/charts/Contracts'
 import { WitnessCharts } from './components/pages/charts/Witnesses'
 import { Broadcast } from './components/pages/tools/Broadcast'
+import { KeyGenerator } from './components/pages/tools/KeyGenerator'
 import StakingOverview from './components/pages/staking/Overview'
 import { StakingClaims, ClaimDetail } from './components/pages/staking/Claims'
 import Settings from './components/pages/Settings'
@@ -295,6 +296,10 @@ const router = createBrowserRouter([
       {
         path: '/tools/broadcast',
         element: <Broadcast />
+      },
+      {
+        path: '/tools/keygen',
+        element: <KeyGenerator />
       },
       {
         path: '/settings',

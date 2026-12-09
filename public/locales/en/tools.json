@@ -110,5 +110,42 @@
     "groups": {
       "consensusUpgrades": "Consensus Upgrades"
     }
+  },
+  "keyGenerator": {
+    "title": "Key Generator",
+    "description": "Derive a single Hive key pair from a BIP39 seed phrase, the way a Ledger device derives one key at a time.",
+    "warning": {
+      "title": "Never share your keys or seed phrase",
+      "description": "Anyone with the key below can take full control of whatever it authorises on the associated Hive account. Derivation happens entirely in your browser; nothing is sent to any server, so you are solely responsible for storing the result safely."
+    },
+    "seedPhrase": "Seed phrase",
+    "seedPhrasePlaceholder": "Enter your 12 or 24 word seed phrase",
+    "seedPhraseHelper": "Separate the words with spaces. Only English BIP39 wordlists are supported.",
+    "seedPhraseTip": "A BIP39 mnemonic, also known as a recovery phrase. It is the single secret the key below is derived from.",
+    "generateSeedPhrase": "Generate",
+    "passphrase": "Passphrase (optional)",
+    "passphrasePlaceholder": "BIP39 passphrase",
+    "passphraseHelper": "The optional 25th word. Leave empty unless your wallet uses one, as it changes every derived key.",
+    "passphraseTip": "An extra secret mixed into the seed derivation. A different passphrase produces a completely different key.",
+    "role": "Key role",
+    "roleTip": "Hive assigns each role its own index in the derivation path: owner 0, active 1, memo 3 and posting 4.",
+    "accountIndex": "Account index",
+    "keyIndex": "Key index",
+    "derivationPath": "Derivation path",
+    "derivationPathHelper": "Hive BIP48 paths are m/48'/13'/<role>'/<account>'/<key>'. Selecting a role or index updates the path above, which stays editable.",
+    "derivationPathTip": "The BIP32 path derived from the seed. Keep the default unless you know the account uses a different path.",
+    "reset": "Reset",
+    "deriveKey": "Derive key",
+    "derivedKey": "Derived key",
+    "derivedKeyTip": "The owner key controls the account itself, active handles funds, posting covers social actions and memo encrypts private messages.",
+    "showPrivateKey": "Show private key",
+    "hidePrivateKey": "Hide private key",
+    "privateKey": "Private key (WIF)",
+    "publicKey": "Public key",
+    "privateKeyHidden": "Hidden, click show private key",
+    "enterSeedPhrase": "Please enter or generate a seed phrase",
+    "invalidSeedPhrase": "Invalid seed phrase, check the words and their order",
+    "generateError": "Failed to generate seed phrase",
+    "deriveError": "Failed to derive key"
   }
 }

@@ -55,5 +55,7 @@
   "nftCollections": "NFTコレクション",
   "nftCollectionsSub": "Magi NFTコレクション",
   "tokens": "トークン",
-  "tokensSub": "Magi代替性トークン"
+  "tokensSub": "Magi代替性トークン",
+  "keyGenerator": "キー生成",
+  "keyGeneratorSub": "シードフレーズから Hive キーを導出"
 }

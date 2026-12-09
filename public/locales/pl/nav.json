@@ -55,5 +55,7 @@
   "nftCollections": "Kolekcje NFT",
   "nftCollectionsSub": "Kolekcje NFT Magi",
   "tokens": "Tokeny",
-  "tokensSub": "Zamienne tokeny Magi"
+  "tokensSub": "Zamienne tokeny Magi",
+  "keyGenerator": "Generator kluczy",
+  "keyGeneratorSub": "Wyprowadź klucze Hive z frazy seed"
 }

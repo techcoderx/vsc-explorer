@@ -144,7 +144,8 @@ const getNavItems = (t: TFunction): NavItem[] => [
     children: [
       { label: t('verifyContract'), subLabel: t('verifyContractSub'), href: '/tools/verify/contract' },
       { label: t('dagInspector'), subLabel: t('dagInspectorSub'), href: '/tools/dag' },
-      { label: t('broadcastTransaction'), subLabel: t('broadcastTransactionSub'), href: '/tools/broadcast' }
+      { label: t('broadcastTransaction'), subLabel: t('broadcastTransactionSub'), href: '/tools/broadcast' },
+      { label: t('keyGenerator'), subLabel: t('keyGeneratorSub'), href: '/tools/keygen' }
     ]
   }
 ]

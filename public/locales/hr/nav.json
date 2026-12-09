@@ -55,5 +55,7 @@
   "nftCollections": "NFT kolekcije",
   "nftCollectionsSub": "Magi NFT kolekcije",
   "tokens": "Tokeni",
-  "tokensSub": "Zamjenjivi Magi tokeni"
+  "tokensSub": "Zamjenjivi Magi tokeni",
+  "keyGenerator": "Generator ključeva",
+  "keyGeneratorSub": "Izvedi Hive ključeve iz seed fraze"
 }

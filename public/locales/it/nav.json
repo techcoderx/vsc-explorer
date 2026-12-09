@@ -55,5 +55,7 @@
   "nftCollections": "Collezioni NFT",
   "nftCollectionsSub": "Collezioni NFT di Magi",
   "tokens": "Token",
-  "tokensSub": "Token fungibili di Magi"
+  "tokensSub": "Token fungibili di Magi",
+  "keyGenerator": "Generatore di chiavi",
+  "keyGeneratorSub": "Deriva chiavi Hive da una frase seed"
 }

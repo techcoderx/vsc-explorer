@@ -55,5 +55,7 @@
   "nftCollections": "Collections NFT",
   "nftCollectionsSub": "Collections NFT Magi",
   "tokens": "Jetons",
-  "tokensSub": "Jetons fongibles Magi"
+  "tokensSub": "Jetons fongibles Magi",
+  "keyGenerator": "Générateur de clés",
+  "keyGeneratorSub": "Dériver des clés Hive à partir d’une phrase de récupération"
 }

@@ -55,5 +55,7 @@
   "nftCollections": "NFT 컬렉션",
   "nftCollectionsSub": "Magi NFT 컬렉션",
   "tokens": "토큰",
-  "tokensSub": "Magi 대체 가능 토큰"
+  "tokensSub": "Magi 대체 가능 토큰",
+  "keyGenerator": "키 생성기",
+  "keyGeneratorSub": "시드 구문에서 Hive 키 파생"
 }

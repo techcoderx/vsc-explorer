@@ -55,5 +55,7 @@
   "nftCollections": "NFT संग्रह",
   "nftCollectionsSub": "Magi NFT संग्रह",
   "tokens": "टोकन",
-  "tokensSub": "Magi फंजिबल टोकन"
+  "tokensSub": "Magi फंजिबल टोकन",
+  "keyGenerator": "की जनरेटर",
+  "keyGeneratorSub": "सीड वाक्यांश से Hive कुंजियाँ प्राप्त करें"
 }

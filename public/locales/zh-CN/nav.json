@@ -55,5 +55,7 @@
   "nftCollections": "NFT 合集",
   "nftCollectionsSub": "Magi NFT 合集",
   "tokens": "代币",
-  "tokensSub": "Magi 同质化代币"
+  "tokensSub": "Magi 同质化代币",
+  "keyGenerator": "密钥生成器",
+  "keyGeneratorSub": "从助记词派生 Hive 密钥"
 }

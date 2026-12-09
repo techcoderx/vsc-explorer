@@ -55,5 +55,7 @@
   "nftCollections": "NFT-Sammlungen",
   "nftCollectionsSub": "Magi NFT-Sammlungen",
   "tokens": "Token",
-  "tokensSub": "Fungible Magi-Token"
+  "tokensSub": "Fungible Magi-Token",
+  "keyGenerator": "Schlüsselgenerator",
+  "keyGeneratorSub": "Hive-Schlüssel aus einer Seed-Phrase ableiten"
 }
