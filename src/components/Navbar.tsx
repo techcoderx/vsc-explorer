@@ -145,7 +145,9 @@ const getNavItems = (t: TFunction): NavItem[] => [
       { label: t('verifyContract'), subLabel: t('verifyContractSub'), href: '/tools/verify/contract' },
       { label: t('dagInspector'), subLabel: t('dagInspectorSub'), href: '/tools/dag' },
       { label: t('broadcastTransaction'), subLabel: t('broadcastTransactionSub'), href: '/tools/broadcast' },
-      { label: t('keyGenerator'), subLabel: t('keyGeneratorSub'), href: '/tools/keygen' }
+      ...(getConf().netId === 'vsc-testnet'
+        ? [{ label: t('keyGenerator'), subLabel: t('keyGeneratorSub'), href: '/tools/keygen' }]
+        : [])
     ]
   }
 ]
@@ -302,14 +304,7 @@ const MobileNavItem = ({ label, children, href }: NavItem) => {
       {children && (
         <Collapsible.Root open={isOpen}>
           <Collapsible.Content style={{ marginTop: '0!important' }}>
-            <Stack
-              mt={0}
-              pl={4}
-              borderLeft={1}
-              borderStyle={'solid'}
-              borderColor={borderColorVal}
-              align={'start'}
-            >
+            <Stack mt={0} pl={4} borderLeft={1} borderStyle={'solid'} borderColor={borderColorVal} align={'start'}>
               {children.map((child) => (
                 <Box asChild key={child.label} py={2}>
                   <ReactRouterLink to={child.href ?? '#'}>{child.label}</ReactRouterLink>
